@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOLE Establishment Registration Form</title>
+</head>
+<body>
+
+<center>
+    <h3>Republic of the Philippines</h3>
+    <h3>DEPARTMENT OF LABOR AND EMPLOYMENT</h3>
+    <p>Regional Office No. <input type="text" name="regional_office" size="15"></p>
+    <h4>Registry of Establishment</h4>
+</center>
+
+<form>
+
+    <p>
+        1. Name of Establishment:
+        <input type="text" name="establishment" size="80" required>
+    </p>
+
+    <p>
+        2. Address:
+        <input type="text" name="address" size="90">
+    </p>
+
+    <table border="1" cellpadding="5" cellspacing="0" width="100%">
+        <tr>
+            <td>Street<br>
+                <input type="text" name="street" size="20">
+            </td>
+            <td>City/Municipality<br>
+                <input type="text" name="city" size="20">
+            </td>
+            <td>Province<br>
+                <input type="text" name="province" size="20">
+            </td>
+        </tr>
+    </table>
+
+    <p>
+        3. TIN:
+        <input type="text" name="tin" size="30">
+    </p>
+
+    <p>
+        4. Telephone No.:
+        <input type="tel" name="telephone" size="20">
+
+        Fax No.:
+        <input type="text" name="fax" size="20">
+
+        Email Address:
+        <input type="email" name="email" size="25">
+    </p>
+
+    <p>
+        5. Name of Manager/Owner:
+        <input type="text" name="manager" size="80">
+    </p>
+
+    <p>
+        6. Nature of Business and Product Manufactured,
+        Service Rendered or Merchandise Sold:
+    </p>
+
+    <p>
+        <i>
+        Example: Manufacturing, Textile, Construction,
+        Agriculture, Livestock, Forestry, Logging,
+        Services, Generation and Distribution of Electricity,
+        Commerce, Lumber and Construction Materials,
+        Wholesale or Retail
+        </i>
+    </p>
+
+    <textarea name="business_nature" rows="4" cols="100"></textarea>
+
+    <hr>
+
+    <h4>7. Number of Employees</h4>
+
+    <table border="1" cellpadding="5" cellspacing="0" width="100%">
+        <tr>
+            <th></th>
+            <th>Total</th>
+            <th>Filipinos</th>
+            <th>Resident Alien</th>
+            <th>Non-Resident Alien</th>
+            <th>Below 15 yrs</th>
+            <th>15-17 yrs</th>
+            <th>18-30 yrs</th>
+            <th>Above 30 yrs</th>
+        </tr>
+
+        <tr>
+            <td>Male</td>
+            <td><input type="number" name="male_total" min="0"></td>
+            <td><input type="number" name="male_filipino" min="0"></td>
+            <td><input type="number" name="male_resident" min="0"></td>
+            <td><input type="number" name="male_nonresident" min="0"></td>
+            <td><input type="number" name="male_below15" min="0"></td>
+            <td><input type="number" name="male_15_17" min="0"></td>
+            <td><input type="number" name="male_18_30" min="0"></td>
+            <td><input type="number" name="male_above30" min="0"></td>
+        </tr>
+
+        <tr>
+            <td>Female</td>
+            <td><input type="number" name="female_total" min="0"></td>
+            <td><input type="number" name="female_filipino" min="0"></td>
+            <td><input type="number" name="female_resident" min="0"></td>
+            <td><input type="number" name="female_nonresident" min="0"></td>
+            <td><input type="number" name="female_below15" min="0"></td>
+            <td><input type="number" name="female_15_17" min="0"></td>
+            <td><input type="number" name="female_18_30" min="0"></td>
+            <td><input type="number" name="female_above30" min="0"></td>
+        </tr>
+
+        <tr>
+            <td>Grand Total</td>
+            <td><input type="number" name="grand_total" min="0"></td>
+            <td><input type="number" name="grand_filipino" min="0"></td>
+            <td><input type="number" name="grand_resident" min="0"></td>
+            <td><input type="number" name="grand_nonresident" min="0"></td>
+            <td><input type="number" name="grand_below15" min="0"></td>
+            <td><input type="number" name="grand_15_17" min="0"></td>
+            <td><input type="number" name="grand_18_30" min="0"></td>
+            <td><input type="number" name="grand_above30" min="0"></td>
+        </tr>
+    </table>
+
+    <p>
+        8. Name and Address of Labor Union, if any:
+        <input type="text" name="labor_union" size="60">
+    </p>
+
+    <p>
+        BLR Registration No.:
+        <input type="text" name="blr_registration" size="30">
+    </p>
+
+    <h4>9. Technical Information (Please check/Enumerate)</h4>
+
+    <p>9a. Machinery, Equipment and Other Devices:</p>
+
+    <input type="checkbox" name="machinery" value="Circular Saw">
+    Circular Saw
+
+    <input type="checkbox" name="machinery" value="Machine Drill Press">
+    Machine Drill Press
+
+    <input type="checkbox" name="machinery" value="Boiler">
+    Boiler
+
+    <input type="checkbox" name="machinery" value="Pressure Vessel">
+    Pressure Vessel
+
+    <input type="checkbox" name="machinery" value="Internal Combustion Engine">
+    Internal Combustion Engine
+
+    <br>
+
+    <input type="checkbox" name="machinery" value="Engine Diesel">
+    Engine Diesel
+
+    <input type="checkbox" name="machinery" value="Gasoline">
+    Gasoline
+
+    <input type="checkbox" name="machinery" value="Other">
+    Other, Specify:
+    <input type="text" name="other_machinery">
+
+    <p>9b. Materials Handling Equipment:</p>
+
+    <input type="checkbox" name="equipment" value="Power Trucks">
+    Power Trucks
+
+    <input type="checkbox" name="equipment" value="Hand Trucks">
+    Hand Trucks
+
+    <input type="checkbox" name="equipment" value="Conveyor">
+    Conveyor
+
+    <input type="checkbox" name="equipment" value="Forklift">
+    Forklift
+
+    <input type="checkbox" name="equipment" value="Cranes">
+    Cranes
+
+    <input type="checkbox" name="equipment" value="Others">
+    Others, Specify:
+    <input type="text" name="other_equipment">
+
+    <p>9c. Chemical Substances Used or Handled:</p>
+
+    <textarea name="chemicals" rows="3" cols="80"></textarea>
+
+    <p>
+        10. If Branch Unit, Name of Parent Establishment:
+        <input type="text" name="parent_establishment" size="60">
+    </p>
+
+    <p>
+        Location:
+        <input type="text" name="parent_location" size="80">
+    </p>
+
+    <p>
+        11. Current Capitalization:
+        <input type="number" name="capitalization" min="0">
+
+        Total Assets:
+        <input type="number" name="assets" min="0">
+    </p>
+
+    <p>
+        12. Photocopy of DTI Certificate of Registration /
+        Business Permit (please attach)
+    </p>
+
+    <hr>
+
+    <h4>FOR RE-REGISTRATION ACCOMPLISH ALSO:</h4>
+
+    <p>
+        13. Past Application Number:
+        <input type="text" name="past_application">
+
+        Date of Application:
+        <input type="date" name="application_date">
+    </p>
+
+    <p>
+        14. If Changing Name of Establishment,
+        State Former Name:
+        <input type="text" name="former_name" size="60">
+    </p>
+
+    <p>
+        15. If Changing Location, Give Past Address:
+        <input type="text" name="past_address" size="70">
+    </p>
+
+    <br>
+
+    <p>
+        I hereby certify that the above information is true and correct.
+    </p>
+
+    <br><br>
+
+    <center>
+        <input type="text" name="owner_signature" size="40">
+        <br>
+        Owner/President
+    </center>
+
+    <br><br>
+
+    <p>
+        Date Filed:
+        <input type="date" name="date_filed">
+
+        Date Approved:
+        <input type="date" name="date_approved">
+    </p>
+
+    <p>
+        Approved by:
+        <input type="text" name="approved_by" size="50">
+        <br>
+        Regional Director or Assistant Regional Director
+        <br>
+        Director Head of Field Office
+    </p>
+
+    <br>
+
+    <input type="submit" value="Submit Form">
+    <input type="reset" value="Clear Form">
+
+</form>
+
+</body>
+</html>
+Sent 2d ago
+Compose
+Write to
+
+

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS COLOR EXERCISE</title>
+    <style type="text/css">
+        /* Universal Selector */
+        * {
+            font-family: Arial, Verdana, sans-serif;
+            box-sizing: border-box;
+        }
+
+        /* Body & Background */
+        body {
+            background-color: rgb(233, 225, 227);
+            color: #2c3e50;
+            margin: 0;
+        }
+
+        /* Header */
+        header {
+            background-color: black;
+            color: #ffffff;
+            text-align: center;
+            padding: 25px 20px;
+        }
+
+        header h1 {
+            color: white;
+            font-family: "Courier New", monospace;
+            margin: 0 0 8px 0;
+        }
+
+        header p {
+            color: #e9ecf0;
+            margin: 0;
+        }
+
+        /* Navigation Bar */
+        .navbar ul {
+            list-style-type: none;
+            background-color: hsl(0, 59%, 37%);
+            padding: 0;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        .navbar li {
+            float: left;
+        }
+
+        .navbar a {
+            color: skyblue;
+            text-decoration: none;
+            padding: 15px;
+            display: block;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .navbar a:hover {
+            background-color: hsl(0, 0%, 10%);
+            color: #ffd166;
+        }
+
+        /* Main Website Layout */
+        main {
+            overflow: hidden;
+            margin: 20px;
+        }
+
+        aside {
+            width: 22%;
+            float: left;
+            padding: 15px;
+            background-color: black;
+            border: 2px solid black;
+            border-radius: 5px;
+        }
+
+        section {
+            width: 39%;
+            float: left;
+            padding: 15px 25px;
+        }
+
+        article {
+            width: 39%;
+            float: left;
+            padding: 15px 25px;
+        }
+
+        /* Headings */
+        h1 {
+            color: rgba(192, 7, 238, 0.904);
+            font-family: "Courier New", monospace;
+        }
+
+        h2 {
+            color: black;
+        }
+
+        h3 {
+            color: rgb(40, 116, 166);
+        }
+
+        /* Paragraphs & Links */
+        p {
+            color: #34495e;
+            line-height: 1.5;
+        }
+
+        main a {
+            color: rgb(0, 102, 204);
+            text-decoration: none;
+        }
+
+        main a:hover {
+            color: rgb(204, 0, 0);
+            text-decoration: underline;
+        }
+
+        /* Lists */
+        aside ul {
+            list-style-type: square;
+            color: #42a016e7;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        /* Container / Box */
+        .info-box {
+            background-color: black;
+            border: 2px solid black;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            background-color: #ffffff;
+        }
+
+        th, td {
+            border: 1px solid #f19d3c;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: black;
+            color: white;
+        }
+
+        /* Footer */
+        footer {
+            clear: both;
+            background-color: #5058c7;
+            color: #ffffff;
+            text-align: center;
+            padding: 18px 20px;
+        }
+
+        /* Responsive Mobile Layout */
+        @media screen and (max-width: 600px) {
+            aside, section, article {
+                width: 100%;
+                float: none;
+                padding: 15px;
+            }
+
+            .navbar li {
+                float: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER (INTRODUCTION) -->
+    <header>
+        <h1>MY PORTFOLIO IN WEB DESIGN</h1>
+        <h1>Rjay L. Gallano</h1>
+        <h1>BSOA 2nd Year Student at Northwest Samar State University (NwSSU), Calbayog City</h1>
+    </header>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar" aria-label="Main Navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="https://www.facebook.com/share/v/1APmbHUwdG/">Ex 1</a></li>
+            <li><a href="index (2).html">Ex 2</a></li>
+            <li><a href="index (3).html">Ex 3</a></li>
+            <li><a href="index (4).html">Ex 4</a></li>
+            <li><a href="index (5).html">Ex 5</a></li>
+            <li><a href="index (6).html">Ex 6</a></li>
+            <li><a href="index (7).html">Ex 7</a></li>
+            <li><a href="index (8).html">Ex 8</a></li>
+        </ul>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <!-- SIDEBAR / FAVORITE COLORS & HOBBIES -->
+        <aside>
+            <h3>About Me</h3>
+            <p>Hi! My name is Rjay L. Gallano, a 22-year-old BSOA 2nd year student at Northwest Samar State University, living in Brgy. Cabacungan, Oquendo 2 District, Calbayog City, Samar.</p>
+
+            <h3>Favorite Colors</h3>
+            <ul>
+                <li>Sky Blue</li>
+                <li>Green</li>
+                <li>Pink</li>
+            </ul>
+
+            <h3>Hobbies</h3>
+            <ul>
+                <li>Singing</li>
+                <li>Drawing</li>
+                <li>Listening to music</li>
+            </ul>
+        </aside>
+
+        <!-- MAIN SECTION -->
+        <section>
+            <h2>Learning CSS Color</h2>
+            <p>This is my CSS color exercise where I practice using color names, HEX codes, RGB, RGBA, and HSL to make web pages more attractive and readable.</p>
+
+            <div class="info-box">
+                <h3>Special Announcement!</h3>
+                <p>CSS makes web pages more attractive and helps organize layouts cleanly across desktop and mobile screens.</p>
+                <p>Visit my <a href="https://www.facebook.com/share/v/1Ba3rnwqLV/" target="_blank">favorite website</a> or explore <a href="https://developer.mozilla.org" target="_blank">MDN Web Docs</a>.</p>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Color Format</th>
+                        <th>Example</th>
+                        <th>Use Case</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>HEX</td>
+                        <td>#4a2c50</td>
+                        <td>Header &amp; headings</td>
+                    </tr>
+                    <tr>
+                        <td>RGB</td>
+                        <td>rgb(40, 116, 166)</td>
+                        <td>Subheadings &amp; links</td>
+                    </tr>
+                    <tr>
+                        <td>RGBA</td>
+                        <td>rgba(52, 152, 219, 0.1)</td>
+                        <td>Translucent box backgrounds</td>
+                    </tr>
+                    <tr>
+                        <td>HSL</td>
+                        <td>hsl(0, 0%, 25%)</td>
+                        <td>Navigation bar shading</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- ARTICLE -->
+        <article>
+            <h2>My Journey &amp; Goals</h2>
+            <p>Balancing studies and everyday challenges has taught me persistence. With my family's support and trust in God, I am working hard to finish my BSOA degree, build my skills in web development, and create a better future.</p>
+            <p>"Hard work beats talent when talent doesn't work hard." — Tim Notke</p>
+        </article>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Rjay L. Gallano | BSOA-2 — NwSSU Calbayog City</p>
+    </footer>
+
+</body>
+</html>
